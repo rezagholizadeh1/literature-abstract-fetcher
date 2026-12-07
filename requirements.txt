@@ -1,0 +1,6 @@
+pandas>=2.0
+requests>=2.28
+# optional progress bar
+tqdm>=4.65
+# to run the tests
+pytest>=7.0
